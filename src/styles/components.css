@@ -207,6 +207,11 @@ a.card--platform:hover .card__cta {
     color: var(--color-status-discovery);
 }
 
+.badge--award {
+    background-color: var(--color-primary-dark);
+    color: var(--color-text-inverse);
+}
+
 /* ---------- Tags ---------- */
 .tag {
     display: inline-block;
