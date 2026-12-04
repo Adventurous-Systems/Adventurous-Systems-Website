@@ -103,6 +103,12 @@
     line-height: var(--leading-relaxed);
 }
 
+.project-case__actions {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+}
+
 /* Compact process timeline (for inline use) */
 .process-timeline--compact {
     margin-top: var(--space-5);
@@ -323,6 +329,17 @@
 
     .project-case__cta {
         flex-direction: column;
+        align-items: stretch;
+        text-align: center;
+        padding: var(--space-6);
+    }
+
+    .project-case__status-text {
+        min-width: 0;
+    }
+
+    .project-case__actions .btn {
+        white-space: normal;
         text-align: center;
     }
 }

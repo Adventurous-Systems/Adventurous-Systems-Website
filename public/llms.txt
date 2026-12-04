@@ -12,11 +12,12 @@ Adventurous Systems Ltd is based in Edinburgh, UK, and serves clients globally. 
 
 ## Work
 - [Our Work](https://www.adventurous.systems/our-work.html): Pilots and builds in material passports, circular construction, and decentralised AEC delivery
-- [TRACE Marketplace](https://www.adventurous.systems/our-work.html): Scottish Government-funded blockchain marketplace for reusable construction materials
+- [TRACE Marketplace](https://www.adventurous.systems/our-work.html#trace): Scottish Government-funded blockchain marketplace for reusable construction materials. Won the Technology Impact Award at BE-ST's Accelerate to Zero Awards 2026
 
 ## Platforms
 - [AFlow](https://aflow.adventurous.systems): Node-based AI design studio for architects — connect text, image, 3D, and reasoning nodes on one canvas into a governed design process with full authorship tracking and IFC/BIM export (live, invite-only)
 - [Data Hard Hats: AEC Unlocked](https://datahardhats.adventurous.systems): Free, Scottish Government-funded programme helping Scottish AEC SMEs unlock the value in their data and build confidence with AI, across four regional cohorts
+- [TRACE public demo](https://demo.trace.adventurous.systems): Public demo of the TRACE marketplace for reclaimed construction materials, with digital product passports recording origin, condition, quality checks and embodied carbon
 
 ## Company
 - [About](https://www.adventurous.systems/about.html): Company background, team, mission, and research partnerships
