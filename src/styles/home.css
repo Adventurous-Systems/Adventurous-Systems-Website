@@ -419,11 +419,28 @@
     display: block;
     width: 100%;
     height: auto;
-    aspect-ratio: 4 / 5;
     object-fit: cover;
+}
+
+.award-feature__main {
+    aspect-ratio: 4 / 5;
     object-position: center 40%;
     border-radius: var(--radius-xl);
     box-shadow: var(--shadow-lg);
+}
+
+.award-feature__thumbs {
+    display: grid;
+    /* Columns in proportion to each photo's aspect ratio (4:3 and 1600:785),
+       so both render at the same height without cropping. */
+    grid-template-columns: minmax(0, 1.3333fr) minmax(0, 2.0382fr);
+    gap: var(--space-3);
+    margin-top: var(--space-3);
+}
+
+.award-feature__thumbs img {
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
 }
 
 .award-feature__media figcaption {
@@ -498,9 +515,9 @@
         gap: var(--space-8);
     }
 
-    .award-feature__media img {
-        aspect-ratio: 4 / 3;
-        object-position: center 45%;
+    .award-feature__main {
+        aspect-ratio: 1 / 1;
+        object-position: center 20%;
     }
 
     .award-feature__actions {
